@@ -1,0 +1,16 @@
+# Alquiler en Santiago (Chile) vs Winterthur (Suiza): Winterthur (Suiza) es 6,2 veces más caro en dólares (diciembre de 2026)
+
+Comparación del precio mediano de alquiler de vivienda entre Santiago (Chile) (US$ 457, n = 8.404) y Winterthur (Suiza) (US$ 2.851, n = 211) en diciembre de 2026. Winterthur (Suiza) es 6,2 veces más cara que Santiago (Chile) en dólares. Por m²: US$ 9,6 frente a US$ 40,7. Ajustado por poder de compra (PPA), la relación es 2,4. Datos en CSV y JSON (CC BY 4.0).
+
+## Resumen del estudio
+
+- Ajustado por PPA: 965,3 y 2.280,5 dólares internacionales.
+- Santiago (Chile): mediana $ 470.000 (US$ 457).
+- Winterthur (Suiza): mediana CHF 2.430 (US$ 2.851).
+- Por m²: US$ 9,6 en Santiago (Chile) y US$ 40,7 en Winterthur (Suiza).
+
+**Muestra:** 8.615 avisos únicos. Solo se publica una cifra si tiene al menos 30 avisos (100 para ciudades y países en los indicadores generales).
+
+**Estudio completo con datos descargables (CSV y JSON, CC BY 4.0):** [https://www.aptologia.com/estudios/comparar-alquiler-santiago-cl-vs-winterthur-ch](https://www.aptologia.com/estudios/comparar-alquiler-santiago-cl-vs-winterthur-ch)
+
+Fuente: Aptología, estudio original con datos abiertos · [Metodología](https://www.aptologia.com/datos/metodologia) · [Más estudios](https://www.aptologia.com/estudios)

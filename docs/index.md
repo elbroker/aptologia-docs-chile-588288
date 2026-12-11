@@ -1,4 +1,4 @@
-# Estudios de vivienda: Chile — Aptología (652 estudios)
+# Estudios de vivienda: Chile — Aptología (655 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -355,6 +355,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Arriendo en Viña del Mar (Chile): precio mediano $ 640.000 al mes y $ 9.682 por m² (diciembre de 2026)](indice-precios-arriendo-vina-del-mar-chile.md) — estudio: <https://www.aptologia.com/estudios/indice-precios-arriendo-vina-del-mar-chile>
 - [Casas en venta en Algarrobo (Chile): precio mediano UF 7.301,00, UF 46,33 por m² (diciembre de 2026)](precio-casas-venta-algarrobo-chile.md) — estudio: <https://www.aptologia.com/estudios/precio-casas-venta-algarrobo-chile>
 - [Casas en venta en Santo Domingo (Chile): precio mediano UF 12.245,00, UF 66,42 por m² (diciembre de 2026)](precio-casas-venta-santo-domingo-chile.md) — estudio: <https://www.aptologia.com/estudios/precio-casas-venta-santo-domingo-chile>
+- [Casas en venta en Villa Alemana (Chile): precio mediano UF 4.174,35, UF 42,82 por m² (diciembre de 2026)](precio-casas-venta-villa-alemana-chile.md) — estudio: <https://www.aptologia.com/estudios/precio-casas-venta-villa-alemana-chile>
 - [Ciudades de Chile con el m² de arriendo más caro: ranking diciembre de 2026](ranking-ciudades-precio-m2-arriendo-chile.md) — estudio: <https://www.aptologia.com/estudios/ranking-ciudades-precio-m2-arriendo-chile>
 - [Ciudades de Chile con el m² de venta más caro: ranking diciembre de 2026](ranking-ciudades-precio-m2-venta-chile.md) — estudio: <https://www.aptologia.com/estudios/ranking-ciudades-precio-m2-venta-chile>
 - [Ciudades de Chile con mayor rentabilidad bruta del arriendo (diciembre de 2026)](ranking-ciudades-rentabilidad-bruta-chile.md) — estudio: <https://www.aptologia.com/estudios/ranking-ciudades-rentabilidad-bruta-chile>
@@ -444,6 +445,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta de vivienda de 3 habitaciones en Viña del Mar (Chile): mediana UF 6.000,00 para 90 m² (diciembre de 2026)](precio-3-habitaciones-venta-vina-del-mar-chile.md) — estudio: <https://www.aptologia.com/estudios/precio-3-habitaciones-venta-vina-del-mar-chile>
 - [Venta de vivienda de 4 o más habitaciones en Antofagasta (Chile): mediana UF 9.672,00 para 160 m² (diciembre de 2026)](precio-4-o-mas-habitaciones-venta-antofagasta-chile.md) — estudio: <https://www.aptologia.com/estudios/precio-4-o-mas-habitaciones-venta-antofagasta-chile>
 - [Venta de vivienda de 4 o más habitaciones en Quilpué (Chile): mediana UF 6.035,89 para 150 m² (diciembre de 2026)](precio-4-o-mas-habitaciones-venta-quilpue-chile.md) — estudio: <https://www.aptologia.com/estudios/precio-4-o-mas-habitaciones-venta-quilpue-chile>
+- [Venta de vivienda de 4 o más habitaciones en Talca (Chile): mediana UF 7.420,00 para 182 m² (diciembre de 2026)](precio-4-o-mas-habitaciones-venta-talca-chile.md) — estudio: <https://www.aptologia.com/estudios/precio-4-o-mas-habitaciones-venta-talca-chile>
 - [Venta de vivienda de 4 o más habitaciones en Valdivia (Chile): mediana UF 10.710,00 para 225 m² (diciembre de 2026)](precio-4-o-mas-habitaciones-venta-valdivia-chile.md) — estudio: <https://www.aptologia.com/estudios/precio-4-o-mas-habitaciones-venta-valdivia-chile>
 - [Venta en Algarrobo (Chile) por número de habitaciones: de UF 4.070,00 (2 habitaciones) a UF 7.496,50 (4 o más habitaciones) (diciembre de 2026)](precio-por-habitaciones-venta-algarrobo-chile.md) — estudio: <https://www.aptologia.com/estudios/precio-por-habitaciones-venta-algarrobo-chile>
 - [Venta en Algarrobo (Chile) por tamaño: el m² cuesta UF 63,21 en 40 a 69 m² y UF 36,13 en 150 m² o más (diciembre de 2026)](precio-por-tamano-venta-algarrobo-chile.md) — estudio: <https://www.aptologia.com/estudios/precio-por-tamano-venta-algarrobo-chile>
@@ -593,6 +595,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Pucón (Chile) por número de habitaciones: de UF 2.482,16 (estudio o 1 habitación) a UF 9.800,00 (4 o más habitaciones) (diciembre de 2026)](precio-por-habitaciones-venta-pucon-chile.md) — estudio: <https://www.aptologia.com/estudios/precio-por-habitaciones-venta-pucon-chile>
 - [Venta en Pucón (Chile) por tamaño: el m² cuesta UF 75,93 en menos de 40 m² y UF 43,57 en 150 m² o más (diciembre de 2026)](precio-por-tamano-venta-pucon-chile.md) — estudio: <https://www.aptologia.com/estudios/precio-por-tamano-venta-pucon-chile>
 - [Venta en Pucón (Chile) según el número de baños: el m² va de UF 49,25 (3 baños o más) a UF 72,67 (2 baños) (diciembre de 2026)](precio-por-banos-venta-pucon-chile.md) — estudio: <https://www.aptologia.com/estudios/precio-por-banos-venta-pucon-chile>
+- [Venta en Pucón (Chile) vs San Bernardo (Argentina): Pucón (Chile) es 5,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-pucon-cl-vs-san-bernardo-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-pucon-cl-vs-san-bernardo-ar>
 - [Venta en Pucón (Chile) vs Tandil (Argentina): Pucón (Chile) es 2,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-pucon-cl-vs-tandil-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-pucon-cl-vs-tandil-ar>
 - [Venta en Pucón (Chile): precio mediano UF 6.505,57 y UF 63,68 por m² (diciembre de 2026)](indice-precios-venta-pucon-chile.md) — estudio: <https://www.aptologia.com/estudios/indice-precios-venta-pucon-chile>
 - [Venta en Puerto Montt (Chile) por número de habitaciones: de UF 3.352,50 (2 habitaciones) a UF 7.427,52 (4 o más habitaciones) (diciembre de 2026)](precio-por-habitaciones-venta-puerto-montt-chile.md) — estudio: <https://www.aptologia.com/estudios/precio-por-habitaciones-venta-puerto-montt-chile>

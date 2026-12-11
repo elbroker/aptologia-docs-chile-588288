@@ -1,4 +1,4 @@
-# Estudios de vivienda: Chile — Aptología (655 estudios)
+# Estudios de vivienda: Chile — Aptología (656 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -436,6 +436,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Rentabilidad bruta del arriendo en Viña del Mar (Chile): 4,3 % al año (diciembre de 2026)](rentabilidad-bruta-alquiler-vina-del-mar-chile.md) — estudio: <https://www.aptologia.com/estudios/rentabilidad-bruta-alquiler-vina-del-mar-chile>
 - [Solo el 1,6 % de los avisos de arriendo en Chile dice que acepta mascotas (diciembre de 2026)](mascotas-arriendo-chile.md) — estudio: <https://www.aptologia.com/estudios/mascotas-arriendo-chile>
 - [Solo el 2,1 % de los avisos de arriendo en Santiago (Chile) dice que acepta mascotas (diciembre de 2026)](mascotas-arriendo-santiago-chile.md) — estudio: <https://www.aptologia.com/estudios/mascotas-arriendo-santiago-chile>
+- [Venta de vivienda de 2 habitaciones en Coquimbo (Chile): mediana UF 3.325,00 para 55 m² (diciembre de 2026)](precio-2-habitaciones-venta-coquimbo-chile.md) — estudio: <https://www.aptologia.com/estudios/precio-2-habitaciones-venta-coquimbo-chile>
 - [Venta de vivienda de 2 habitaciones en Talca (Chile): mediana UF 2.900,00 para 62 m² (diciembre de 2026)](precio-2-habitaciones-venta-talca-chile.md) — estudio: <https://www.aptologia.com/estudios/precio-2-habitaciones-venta-talca-chile>
 - [Venta de vivienda de 3 habitaciones en Buin (Chile): mediana UF 4.000,00 para 97 m² (diciembre de 2026)](precio-3-habitaciones-venta-buin-chile.md) — estudio: <https://www.aptologia.com/estudios/precio-3-habitaciones-venta-buin-chile>
 - [Venta de vivienda de 3 habitaciones en Iquique (Chile): mediana UF 5.200,00 para 92 m² (diciembre de 2026)](precio-3-habitaciones-venta-iquique-chile.md) — estudio: <https://www.aptologia.com/estudios/precio-3-habitaciones-venta-iquique-chile>

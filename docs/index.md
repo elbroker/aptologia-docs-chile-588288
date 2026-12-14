@@ -1,4 +1,4 @@
-# Estudios de vivienda: Chile — Aptología (1585 estudios)
+# Estudios de vivienda: Chile — Aptología (1586 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -711,6 +711,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Antofagasta (Chile) vs Salamanca (España): Salamanca (España) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-antofagasta-cl-vs-salamanca-es.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-antofagasta-cl-vs-salamanca-es>
 - [Venta en Antofagasta (Chile) vs Samambaia (Brasil): Antofagasta (Chile) es 2,9 veces más cara en dólares (diciembre de 2026)](comparar-venta-antofagasta-cl-vs-samambaia-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-antofagasta-cl-vs-samambaia-br>
 - [Venta en Antofagasta (Chile) vs San Clemente (Argentina): Antofagasta (Chile) es 4,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-antofagasta-cl-vs-san-clemente-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-antofagasta-cl-vs-san-clemente-ar>
+- [Venta en Antofagasta (Chile) vs San Lorenzo (Paraguay): Antofagasta (Chile) es 1,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-antofagasta-cl-vs-san-lorenzo-py.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-antofagasta-cl-vs-san-lorenzo-py>
 - [Venta en Antofagasta (Chile) vs Santa Cruz de la Sierra (Bolivia): Antofagasta (Chile) es 1,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-antofagasta-cl-vs-santa-cruz-de-la-sierra-bo.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-antofagasta-cl-vs-santa-cruz-de-la-sierra-bo>
 - [Venta en Antofagasta (Chile) vs Santa Fe capital (Argentina): Antofagasta (Chile) es 1,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-antofagasta-cl-vs-santa-fe-capital-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-antofagasta-cl-vs-santa-fe-capital-ar>
 - [Venta en Antofagasta (Chile) vs Santo André (Brasil): Antofagasta (Chile) es 1,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-antofagasta-cl-vs-santo-andre-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-antofagasta-cl-vs-santo-andre-br>

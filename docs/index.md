@@ -1,4 +1,4 @@
-# Estudios de vivienda: Chile — Aptología (1638 estudios)
+# Estudios de vivienda: Chile — Aptología (1639 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1434,6 +1434,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Puerto Varas (Chile) vs Quimper (Francia): Puerto Varas (Chile) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-puerto-varas-cl-vs-quimper-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-puerto-varas-cl-vs-quimper-fr>
 - [Venta en Puerto Varas (Chile) vs Quito (Ecuador): Puerto Varas (Chile) es 2,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-puerto-varas-cl-vs-quito-ec.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-puerto-varas-cl-vs-quito-ec>
 - [Venta en Puerto Varas (Chile) vs Rancagua (Chile): Puerto Varas (Chile) es 2,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-puerto-varas-vs-rancagua.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-puerto-varas-vs-rancagua>
+- [Venta en Puerto Varas (Chile) vs Regina (Canadá): Puerto Varas (Chile) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-puerto-varas-cl-vs-regina-ca.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-puerto-varas-cl-vs-regina-ca>
 - [Venta en Puerto Varas (Chile) vs Rio Grande (Brasil): Puerto Varas (Chile) es 4,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-puerto-varas-cl-vs-rio-grande-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-puerto-varas-cl-vs-rio-grande-br>
 - [Venta en Puerto Varas (Chile) vs Saint-Maur-des-Fossés (Francia): Saint-Maur-des-Fossés (Francia) es 1,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-puerto-varas-cl-vs-saint-maur-des-fosses-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-puerto-varas-cl-vs-saint-maur-des-fosses-fr>
 - [Venta en Puerto Varas (Chile) vs Saint-Nazaire (Francia): Puerto Varas (Chile) es 1,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-puerto-varas-cl-vs-saint-nazaire-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-puerto-varas-cl-vs-saint-nazaire-fr>

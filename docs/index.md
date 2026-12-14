@@ -1,4 +1,4 @@
-# Estudios de vivienda: Chile — Aptología (1524 estudios)
+# Estudios de vivienda: Chile — Aptología (1526 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1088,6 +1088,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Iquique (Chile) vs Kelowna (Canadá): Kelowna (Canadá) es 2,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-iquique-cl-vs-kelowna-ca.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-iquique-cl-vs-kelowna-ca>
 - [Venta en Iquique (Chile) vs La Paz (Bolivia): Iquique (Chile) es 1,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-iquique-cl-vs-la-paz-bo.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-iquique-cl-vs-la-paz-bo>
 - [Venta en Iquique (Chile) vs Le Havre (Francia): Iquique (Chile) es 1,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-iquique-cl-vs-le-havre-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-iquique-cl-vs-le-havre-fr>
+- [Venta en Iquique (Chile) vs Lomas de Zamora (Argentina): Iquique (Chile) es 1,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-iquique-cl-vs-lomas-de-zamora-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-iquique-cl-vs-lomas-de-zamora-ar>
 - [Venta en Iquique (Chile) vs Luque (Paraguay): Iquique (Chile) es 2,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-iquique-cl-vs-luque-py.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-iquique-cl-vs-luque-py>
 - [Venta en Iquique (Chile) vs Madrid (España): Madrid (España) es 2,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-iquique-cl-vs-madrid-es.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-iquique-cl-vs-madrid-es>
 - [Venta en Iquique (Chile) vs Maldonado (Uruguay): Iquique (Chile) es 1,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-iquique-cl-vs-maldonado-uy.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-iquique-cl-vs-maldonado-uy>
@@ -1173,6 +1174,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en La Serena (Chile) vs San Fernando (Argentina): La Serena (Chile) es 1,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-serena-cl-vs-san-fernando-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-serena-cl-vs-san-fernando-ar>
 - [Venta en La Serena (Chile) vs San Isidro (Argentina): San Isidro (Argentina) es 1,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-serena-cl-vs-san-isidro-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-serena-cl-vs-san-isidro-ar>
 - [Venta en La Serena (Chile) vs San Lorenzo (Argentina): La Serena (Chile) es 1,9 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-serena-cl-vs-san-lorenzo-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-serena-cl-vs-san-lorenzo-ar>
+- [Venta en La Serena (Chile) vs Santa Clara del Mar (Argentina): La Serena (Chile) es 2,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-serena-cl-vs-santa-clara-del-mar-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-serena-cl-vs-santa-clara-del-mar-ar>
 - [Venta en La Serena (Chile) vs Santa Fe (Argentina): La Serena (Chile) es 2,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-serena-cl-vs-santa-fe-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-serena-cl-vs-santa-fe-ar>
 - [Venta en La Serena (Chile) vs Santiago do Cacém (Portugal): Santiago do Cacém (Portugal) es 3,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-serena-cl-vs-santiago-do-cacem-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-serena-cl-vs-santiago-do-cacem-pt>
 - [Venta en La Serena (Chile) vs São Bernardo do Campo (Brasil): La Serena (Chile) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-serena-cl-vs-sao-bernardo-do-campo-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-serena-cl-vs-sao-bernardo-do-campo-br>

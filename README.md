@@ -1,4 +1,4 @@
-# Estudios de vivienda: Chile — Aptología (1493 estudios)
+# Estudios de vivienda: Chile — Aptología (1494 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1025,6 +1025,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Coquimbo (Chile) vs Marco de Canaveses (Portugal): Marco de Canaveses (Portugal) es 1,6 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-chile-588288.readthedocs.io/es/latest/comparar-venta-coquimbo-cl-vs-marco-de-canaveses-pt) — estudio: <https://www.aptologia.com/estudios/comparar-venta-coquimbo-cl-vs-marco-de-canaveses-pt>
 - [Venta en Coquimbo (Chile) vs Moita (Portugal): Moita (Portugal) es 2,0 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-chile-588288.readthedocs.io/es/latest/comparar-venta-coquimbo-cl-vs-moita-pt) — estudio: <https://www.aptologia.com/estudios/comparar-venta-coquimbo-cl-vs-moita-pt>
 - [Venta en Coquimbo (Chile) vs Montauban (Francia): Montauban (Francia) es 1,6 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-chile-588288.readthedocs.io/es/latest/comparar-venta-coquimbo-cl-vs-montauban-fr) — estudio: <https://www.aptologia.com/estudios/comparar-venta-coquimbo-cl-vs-montauban-fr>
+- [Venta en Coquimbo (Chile) vs Montijo (Portugal): Montijo (Portugal) es 3,2 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-chile-588288.readthedocs.io/es/latest/comparar-venta-coquimbo-cl-vs-montijo-pt) — estudio: <https://www.aptologia.com/estudios/comparar-venta-coquimbo-cl-vs-montijo-pt>
 - [Venta en Coquimbo (Chile) vs Oeiras (Portugal): Oeiras (Portugal) es 5,2 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-chile-588288.readthedocs.io/es/latest/comparar-venta-coquimbo-cl-vs-oeiras-pt) — estudio: <https://www.aptologia.com/estudios/comparar-venta-coquimbo-cl-vs-oeiras-pt>
 - [Venta en Coquimbo (Chile) vs Oliveira do Bairro (Portugal): Oliveira do Bairro (Portugal) es 2,0 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-chile-588288.readthedocs.io/es/latest/comparar-venta-coquimbo-cl-vs-oliveira-do-bairro-pt) — estudio: <https://www.aptologia.com/estudios/comparar-venta-coquimbo-cl-vs-oliveira-do-bairro-pt>
 - [Venta en Coquimbo (Chile) vs Ostende (Bélgica): Ostende (Bélgica) es 2,2 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-chile-588288.readthedocs.io/es/latest/comparar-venta-coquimbo-cl-vs-ostende-be) — estudio: <https://www.aptologia.com/estudios/comparar-venta-coquimbo-cl-vs-ostende-be>

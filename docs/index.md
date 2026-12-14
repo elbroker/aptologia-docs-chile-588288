@@ -1,4 +1,4 @@
-# Estudios de vivienda: Chile — Aptología (1583 estudios)
+# Estudios de vivienda: Chile — Aptología (1585 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1104,6 +1104,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Coquimbo (Chile) vs Torres Novas (Portugal): Torres Novas (Portugal) es 1,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-coquimbo-cl-vs-torres-novas-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-coquimbo-cl-vs-torres-novas-pt>
 - [Venta en Coquimbo (Chile) vs Tours (Francia): Tours (Francia) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-coquimbo-cl-vs-tours-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-coquimbo-cl-vs-tours-fr>
 - [Venta en Coquimbo (Chile) vs Trofa (Portugal): Trofa (Portugal) es 2,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-coquimbo-cl-vs-trofa-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-coquimbo-cl-vs-trofa-pt>
+- [Venta en Coquimbo (Chile) vs Valeria del Mar (Argentina): Coquimbo (Chile) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-coquimbo-cl-vs-valeria-del-mar-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-coquimbo-cl-vs-valeria-del-mar-ar>
 - [Venta en Coquimbo (Chile) vs Valongo (Portugal): Valongo (Portugal) es 2,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-coquimbo-cl-vs-valongo-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-coquimbo-cl-vs-valongo-pt>
 - [Venta en Coquimbo (Chile) vs Vila Franca de Xira (Portugal): Vila Franca de Xira (Portugal) es 2,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-coquimbo-cl-vs-vila-franca-de-xira-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-coquimbo-cl-vs-vila-franca-de-xira-pt>
 - [Venta en Coquimbo (Chile) vs Vila Nova de Cerveira (Portugal): Vila Nova de Cerveira (Portugal) es 1,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-coquimbo-cl-vs-vila-nova-de-cerveira-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-coquimbo-cl-vs-vila-nova-de-cerveira-pt>
@@ -1272,6 +1273,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Papudo (Chile) vs Vila Real de Santo António (Portugal): Vila Real de Santo António (Portugal) es 2,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-papudo-cl-vs-vila-real-de-santo-antonio-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-papudo-cl-vs-vila-real-de-santo-antonio-pt>
 - [Venta en Papudo (Chile) vs Vila Verde (Portugal): Vila Verde (Portugal) es 1,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-papudo-cl-vs-vila-verde-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-papudo-cl-vs-vila-verde-pt>
 - [Venta en Papudo (Chile) vs Villa Robles (Argentina): Villa Robles (Argentina) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-papudo-cl-vs-villa-robles-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-papudo-cl-vs-villa-robles-ar>
+- [Venta en Papudo (Chile) vs Viña del Mar (Chile): Viña del Mar (Chile) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-papudo-vs-vina-del-mar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-papudo-vs-vina-del-mar>
 - [Venta en Papudo (Chile) vs West Kelowna (Canadá): West Kelowna (Canadá) es 2,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-papudo-cl-vs-west-kelowna-ca.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-papudo-cl-vs-west-kelowna-ca>
 - [Venta en Papudo (Chile): precio mediano UF 5.825,00 y UF 87,50 por m² (diciembre de 2026)](indice-precios-venta-papudo-chile.md) — estudio: <https://www.aptologia.com/estudios/indice-precios-venta-papudo-chile>
 - [Venta en Peñaflor (Chile) por número de habitaciones: de UF 3.490,00 (3 habitaciones) a UF 6.586,00 (4 o más habitaciones) (diciembre de 2026)](precio-por-habitaciones-venta-penaflor-chile.md) — estudio: <https://www.aptologia.com/estudios/precio-por-habitaciones-venta-penaflor-chile>

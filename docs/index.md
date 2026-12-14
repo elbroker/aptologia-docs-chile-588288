@@ -1,4 +1,4 @@
-# Estudios de vivienda: Chile — Aptología (1501 estudios)
+# Estudios de vivienda: Chile — Aptología (1502 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -726,6 +726,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Buin (Chile) vs Concón (Chile): Concón (Chile) es 1,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-buin-vs-concon.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-buin-vs-concon>
 - [Venta en Buin (Chile) vs Conselheiro Lafaiete (Brasil): Buin (Chile) es 4,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-buin-cl-vs-conselheiro-lafaiete-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-buin-cl-vs-conselheiro-lafaiete-br>
 - [Venta en Buin (Chile) vs Costa del Este (Argentina): Buin (Chile) es 1,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-buin-cl-vs-costa-del-este-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-buin-cl-vs-costa-del-este-ar>
+- [Venta en Buin (Chile) vs Curitiba (Brasil): Curitiba (Brasil) es 1,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-buin-cl-vs-curitiba-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-buin-cl-vs-curitiba-br>
 - [Venta en Buin (Chile) vs Dallas (Estados Unidos): Dallas (Estados Unidos) es 1,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-buin-cl-vs-dallas-us.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-buin-cl-vs-dallas-us>
 - [Venta en Buin (Chile) vs De la Costa (Argentina): De la Costa (Argentina) es 1,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-buin-cl-vs-de-la-costa-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-buin-cl-vs-de-la-costa-ar>
 - [Venta en Buin (Chile) vs Dijon (Francia): Dijon (Francia) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-buin-cl-vs-dijon-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-buin-cl-vs-dijon-fr>

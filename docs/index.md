@@ -1,4 +1,4 @@
-# Estudios de vivienda: Chile — Aptología (1775 estudios)
+# Estudios de vivienda: Chile — Aptología (1776 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -709,6 +709,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Antofagasta (Chile) vs Guayaquil (Ecuador): Guayaquil (Ecuador) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-antofagasta-cl-vs-guayaquil-ec.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-antofagasta-cl-vs-guayaquil-ec>
 - [Venta en Antofagasta (Chile) vs Guimarães (Portugal): Guimarães (Portugal) es 2,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-antofagasta-cl-vs-guimaraes-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-antofagasta-cl-vs-guimaraes-pt>
 - [Venta en Antofagasta (Chile) vs Iquique (Chile): Iquique (Chile) es 1,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-antofagasta-vs-iquique.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-antofagasta-vs-iquique>
+- [Venta en Antofagasta (Chile) vs Itabirito (Brasil): Antofagasta (Chile) es 5,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-antofagasta-cl-vs-itabirito-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-antofagasta-cl-vs-itabirito-br>
 - [Venta en Antofagasta (Chile) vs Jaén (España): Jaén (España) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-antofagasta-cl-vs-jaen-es.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-antofagasta-cl-vs-jaen-es>
 - [Venta en Antofagasta (Chile) vs La Rochelle (Francia): La Rochelle (Francia) es 1,9 veces más cara en dólares (diciembre de 2026)](comparar-venta-antofagasta-cl-vs-la-rochelle-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-antofagasta-cl-vs-la-rochelle-fr>
 - [Venta en Antofagasta (Chile) vs Lacar (Argentina): Lacar (Argentina) es 1,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-antofagasta-cl-vs-lacar-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-antofagasta-cl-vs-lacar-ar>

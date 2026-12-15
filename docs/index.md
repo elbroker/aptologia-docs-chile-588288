@@ -1,4 +1,4 @@
-# Estudios de vivienda: Chile — Aptología (1711 estudios)
+# Estudios de vivienda: Chile — Aptología (1713 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -885,6 +885,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Colina (Chile) vs Espinho (Portugal): Colina (Chile) es 1,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-colina-cl-vs-espinho-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-colina-cl-vs-espinho-pt>
 - [Venta en Colina (Chile) vs Florianópolis (Brasil): Colina (Chile) es 2,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-colina-cl-vs-florianopolis-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-colina-cl-vs-florianopolis-br>
 - [Venta en Colina (Chile) vs Fortaleza (Brasil): Colina (Chile) es 5,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-colina-cl-vs-fortaleza-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-colina-cl-vs-fortaleza-br>
+- [Venta en Colina (Chile) vs Funchal (Portugal): Funchal (Portugal) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-colina-cl-vs-funchal-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-colina-cl-vs-funchal-pt>
 - [Venta en Colina (Chile) vs Fundão (Portugal): Colina (Chile) es 5,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-colina-cl-vs-fundao-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-colina-cl-vs-fundao-pt>
 - [Venta en Colina (Chile) vs General Rodríguez (Argentina): Colina (Chile) es 2,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-colina-cl-vs-general-rodriguez-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-colina-cl-vs-general-rodriguez-ar>
 - [Venta en Colina (Chile) vs Gondomar (Portugal): Colina (Chile) es 1,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-colina-cl-vs-gondomar-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-colina-cl-vs-gondomar-pt>
@@ -1063,6 +1064,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Concón (Chile) vs Gondomar (Portugal): Gondomar (Portugal) es 1,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-concon-cl-vs-gondomar-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-concon-cl-vs-gondomar-pt>
 - [Venta en Concón (Chile) vs Guadalajara (México): Concón (Chile) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-concon-cl-vs-guadalajara-mx.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-concon-cl-vs-guadalajara-mx>
 - [Venta en Concón (Chile) vs Guayaquil (Ecuador): Concón (Chile) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-concon-cl-vs-guayaquil-ec.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-concon-cl-vs-guayaquil-ec>
+- [Venta en Concón (Chile) vs Guimarães (Portugal): Guimarães (Portugal) es 1,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-concon-cl-vs-guimaraes-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-concon-cl-vs-guimaraes-pt>
 - [Venta en Concón (Chile) vs Itajaí (Brasil): Concón (Chile) es 1,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-concon-cl-vs-itajai-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-concon-cl-vs-itajai-br>
 - [Venta en Concón (Chile) vs Jaraguá do Sul (Brasil): Concón (Chile) es 2,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-concon-cl-vs-jaragua-do-sul-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-concon-cl-vs-jaragua-do-sul-br>
 - [Venta en Concón (Chile) vs José C. Paz (Argentina): Concón (Chile) es 4,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-concon-cl-vs-jose-c-paz-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-concon-cl-vs-jose-c-paz-ar>

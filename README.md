@@ -1,4 +1,4 @@
-# Estudios de vivienda: Chile — Aptología (1800 estudios)
+# Estudios de vivienda: Chile — Aptología (1801 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1353,6 +1353,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en La Serena (Chile) vs Peniche (Portugal): Peniche (Portugal) es 2,6 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-chile-588288.readthedocs.io/es/latest/comparar-venta-la-serena-cl-vs-peniche-pt) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-serena-cl-vs-peniche-pt>
 - [Venta en La Serena (Chile) vs Pilar (Argentina): Pilar (Argentina) es 1,3 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-chile-588288.readthedocs.io/es/latest/comparar-venta-la-serena-cl-vs-pilar-ar) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-serena-cl-vs-pilar-ar>
 - [Venta en La Serena (Chile) vs Port Coquitlam (Canadá): Port Coquitlam (Canadá) es 3,6 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-chile-588288.readthedocs.io/es/latest/comparar-venta-la-serena-cl-vs-port-coquitlam-ca) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-serena-cl-vs-port-coquitlam-ca>
+- [Venta en La Serena (Chile) vs Portimão (Portugal): Portimão (Portugal) es 2,8 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-chile-588288.readthedocs.io/es/latest/comparar-venta-la-serena-cl-vs-portimao-pt) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-serena-cl-vs-portimao-pt>
 - [Venta en La Serena (Chile) vs Posadas (Argentina): La Serena (Chile) es 1,4 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-chile-588288.readthedocs.io/es/latest/comparar-venta-la-serena-cl-vs-posadas-ar) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-serena-cl-vs-posadas-ar>
 - [Venta en La Serena (Chile) vs Puchuncaví (Chile): Puchuncaví (Chile) es 2,9 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-chile-588288.readthedocs.io/es/latest/comparar-venta-la-serena-vs-puchuncavi) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-serena-vs-puchuncavi>
 - [Venta en La Serena (Chile) vs Punta del Este (Uruguay): Punta del Este (Uruguay) es 2,6 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-chile-588288.readthedocs.io/es/latest/comparar-venta-la-serena-cl-vs-punta-del-este-uy) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-serena-cl-vs-punta-del-este-uy>

@@ -1,4 +1,4 @@
-# Estudios de vivienda: Chile — Aptología (1842 estudios)
+# Estudios de vivienda: Chile — Aptología (1843 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1132,6 +1132,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Concón (Chile) vs León (España): León (España) es 1,0 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-chile-588288.readthedocs.io/es/latest/comparar-venta-concon-cl-vs-leon-es) — estudio: <https://www.aptologia.com/estudios/comparar-venta-concon-cl-vs-leon-es>
 - [Venta en Concón (Chile) vs Lima (Perú): Concón (Chile) es 1,3 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-chile-588288.readthedocs.io/es/latest/comparar-venta-concon-cl-vs-lima-pe) — estudio: <https://www.aptologia.com/estudios/comparar-venta-concon-cl-vs-lima-pe>
 - [Venta en Concón (Chile) vs Lleida (España): Concón (Chile) es 1,4 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-chile-588288.readthedocs.io/es/latest/comparar-venta-concon-cl-vs-lleida-es) — estudio: <https://www.aptologia.com/estudios/comparar-venta-concon-cl-vs-lleida-es>
+- [Venta en Concón (Chile) vs Mar de Ajo (Argentina): Concón (Chile) es 5,8 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-chile-588288.readthedocs.io/es/latest/comparar-venta-concon-cl-vs-mar-de-ajo-ar) — estudio: <https://www.aptologia.com/estudios/comparar-venta-concon-cl-vs-mar-de-ajo-ar>
 - [Venta en Concón (Chile) vs Marco de Canaveses (Portugal): Concón (Chile) es 1,1 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-chile-588288.readthedocs.io/es/latest/comparar-venta-concon-cl-vs-marco-de-canaveses-pt) — estudio: <https://www.aptologia.com/estudios/comparar-venta-concon-cl-vs-marco-de-canaveses-pt>
 - [Venta en Concón (Chile) vs Marseille (Francia): Concón (Chile) es 1,1 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-chile-588288.readthedocs.io/es/latest/comparar-venta-concon-cl-vs-marseille-fr) — estudio: <https://www.aptologia.com/estudios/comparar-venta-concon-cl-vs-marseille-fr>
 - [Venta en Concón (Chile) vs Mission (Canadá): Mission (Canadá) es 2,3 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-chile-588288.readthedocs.io/es/latest/comparar-venta-concon-cl-vs-mission-ca) — estudio: <https://www.aptologia.com/estudios/comparar-venta-concon-cl-vs-mission-ca>

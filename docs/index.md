@@ -1,4 +1,4 @@
-# Estudios de vivienda: Chile — Aptología (1892 estudios)
+# Estudios de vivienda: Chile — Aptología (1893 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1026,6 +1026,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Concepción (Chile) vs Fafe (Portugal): Fafe (Portugal) es 2,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-concepcion-cl-vs-fafe-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-concepcion-cl-vs-fafe-pt>
 - [Venta en Concepción (Chile) vs Farroupilha (Brasil): Concepción (Chile) es 2,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-concepcion-cl-vs-farroupilha-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-concepcion-cl-vs-farroupilha-br>
 - [Venta en Concepción (Chile) vs Fernando de la Mora (Paraguay): Concepción (Chile) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-concepcion-cl-vs-fernando-de-la-mora-py.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-concepcion-cl-vs-fernando-de-la-mora-py>
+- [Venta en Concepción (Chile) vs Figueira da Foz (Portugal): Figueira da Foz (Portugal) es 2,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-concepcion-cl-vs-figueira-da-foz-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-concepcion-cl-vs-figueira-da-foz-pt>
 - [Venta en Concepción (Chile) vs Florianópolis (Brasil): Florianópolis (Brasil) es 1,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-concepcion-cl-vs-florianopolis-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-concepcion-cl-vs-florianopolis-br>
 - [Venta en Concepción (Chile) vs Fortaleza (Brasil): Concepción (Chile) es 1,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-concepcion-cl-vs-fortaleza-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-concepcion-cl-vs-fortaleza-br>
 - [Venta en Concepción (Chile) vs Fréjus (Francia): Fréjus (Francia) es 1,9 veces más cara en dólares (diciembre de 2026)](comparar-venta-concepcion-cl-vs-frejus-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-concepcion-cl-vs-frejus-fr>

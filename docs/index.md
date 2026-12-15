@@ -1,4 +1,4 @@
-# Estudios de vivienda: Chile — Aptología (1689 estudios)
+# Estudios de vivienda: Chile — Aptología (1690 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1491,6 +1491,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Puerto Varas (Chile) vs Talca (Chile): Puerto Varas (Chile) es 2,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-puerto-varas-vs-talca.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-puerto-varas-vs-talca>
 - [Venta en Puerto Varas (Chile) vs Tandil (Argentina): Puerto Varas (Chile) es 2,9 veces más cara en dólares (diciembre de 2026)](comparar-venta-puerto-varas-cl-vs-tandil-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-puerto-varas-cl-vs-tandil-ar>
 - [Venta en Puerto Varas (Chile) vs Tondela (Portugal): Puerto Varas (Chile) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-puerto-varas-cl-vs-tondela-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-puerto-varas-cl-vs-tondela-pt>
+- [Venta en Puerto Varas (Chile) vs Valencia (España): Valencia (España) es 1,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-puerto-varas-cl-vs-valencia-es.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-puerto-varas-cl-vs-valencia-es>
 - [Venta en Puerto Varas (Chile) vs Viana do Castelo (Portugal): Viana do Castelo (Portugal) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-puerto-varas-cl-vs-viana-do-castelo-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-puerto-varas-cl-vs-viana-do-castelo-pt>
 - [Venta en Puerto Varas (Chile) vs Vieira do Minho (Portugal): Puerto Varas (Chile) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-puerto-varas-cl-vs-vieira-do-minho-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-puerto-varas-cl-vs-vieira-do-minho-pt>
 - [Venta en Puerto Varas (Chile) vs Vila Franca de Xira (Portugal): Vila Franca de Xira (Portugal) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-puerto-varas-cl-vs-vila-franca-de-xira-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-puerto-varas-cl-vs-vila-franca-de-xira-pt>

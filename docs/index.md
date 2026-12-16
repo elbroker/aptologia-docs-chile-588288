@@ -1,4 +1,4 @@
-# Estudios de vivienda: Chile — Aptología (1918 estudios)
+# Estudios de vivienda: Chile — Aptología (1920 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1735,6 +1735,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Quilpué (Chile) vs Vila Verde (Portugal): Vila Verde (Portugal) es 2,9 veces más cara en dólares (diciembre de 2026)](comparar-venta-quilpue-cl-vs-vila-verde-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-quilpue-cl-vs-vila-verde-pt>
 - [Venta en Quilpué (Chile) vs Villa Gesell (Argentina): Quilpué (Chile) es 1,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-quilpue-cl-vs-villa-gesell-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-quilpue-cl-vs-villa-gesell-ar>
 - [Venta en Quilpué (Chile) vs Villarrica (Chile): Villarrica (Chile) es 2,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-quilpue-vs-villarrica.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-quilpue-vs-villarrica>
+- [Venta en Quilpué (Chile) vs Viseu (Portugal): Viseu (Portugal) es 3,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-quilpue-cl-vs-viseu-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-quilpue-cl-vs-viseu-pt>
 - [Venta en Quilpué (Chile) vs West Vancouver (Canadá): West Vancouver (Canadá) es 17,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-quilpue-cl-vs-west-vancouver-ca.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-quilpue-cl-vs-west-vancouver-ca>
 - [Venta en Quilpué (Chile) vs Yerba Buena (Argentina): Yerba Buena (Argentina) es 1,9 veces más cara en dólares (diciembre de 2026)](comparar-venta-quilpue-cl-vs-yerba-buena-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-quilpue-cl-vs-yerba-buena-ar>
 - [Venta en Quilpué (Chile): precio mediano UF 3.407,69 y UF 41,38 por m² (diciembre de 2026)](indice-precios-venta-quilpue-chile.md) — estudio: <https://www.aptologia.com/estudios/indice-precios-venta-quilpue-chile>
@@ -1765,6 +1766,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Rancagua (Chile) vs Tlajomulco de Zúñiga (México): Tlajomulco de Zúñiga (México) es 2,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-rancagua-cl-vs-tlajomulco-de-zuniga-mx.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-rancagua-cl-vs-tlajomulco-de-zuniga-mx>
 - [Venta en Rancagua (Chile) vs Tomar (Portugal): Tomar (Portugal) es 2,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-rancagua-cl-vs-tomar-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-rancagua-cl-vs-tomar-pt>
 - [Venta en Rancagua (Chile) vs Toulouse (Francia): Toulouse (Francia) es 2,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-rancagua-cl-vs-toulouse-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-rancagua-cl-vs-toulouse-fr>
+- [Venta en Rancagua (Chile) vs Trofa (Portugal): Trofa (Portugal) es 3,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-rancagua-cl-vs-trofa-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-rancagua-cl-vs-trofa-pt>
 - [Venta en Rancagua (Chile) vs Valeria del Mar (Argentina): Valeria del Mar (Argentina) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-rancagua-cl-vs-valeria-del-mar-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-rancagua-cl-vs-valeria-del-mar-ar>
 - [Venta en Rancagua (Chile) vs Versailles (Francia): Versailles (Francia) es 5,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-rancagua-cl-vs-versailles-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-rancagua-cl-vs-versailles-fr>
 - [Venta en Rancagua (Chile) vs Viana do Castelo (Portugal): Viana do Castelo (Portugal) es 2,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-rancagua-cl-vs-viana-do-castelo-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-rancagua-cl-vs-viana-do-castelo-pt>

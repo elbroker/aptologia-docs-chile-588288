@@ -1,4 +1,4 @@
-# Estudios de vivienda: Chile — Aptología (1943 estudios)
+# Estudios de vivienda: Chile — Aptología (1945 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -752,6 +752,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Antofagasta (Chile) vs Oliveira de Azeméis (Portugal): Oliveira de Azeméis (Portugal) es 1,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-antofagasta-cl-vs-oliveira-de-azemeis-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-antofagasta-cl-vs-oliveira-de-azemeis-pt>
 - [Venta en Antofagasta (Chile) vs Ostende (Bélgica): Ostende (Bélgica) es 1,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-antofagasta-cl-vs-ostende-be.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-antofagasta-cl-vs-ostende-be>
 - [Venta en Antofagasta (Chile) vs Palhoça (Brasil): Antofagasta (Chile) es 1,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-antofagasta-cl-vs-palhoca-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-antofagasta-cl-vs-palhoca-br>
+- [Venta en Antofagasta (Chile) vs Pau (Francia): Pau (Francia) es 1,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-antofagasta-cl-vs-pau-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-antofagasta-cl-vs-pau-fr>
 - [Venta en Antofagasta (Chile) vs Petrópolis (Brasil): Antofagasta (Chile) es 1,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-antofagasta-cl-vs-petropolis-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-antofagasta-cl-vs-petropolis-br>
 - [Venta en Antofagasta (Chile) vs Port Coquitlam (Canadá): Port Coquitlam (Canadá) es 3,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-antofagasta-cl-vs-port-coquitlam-ca.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-antofagasta-cl-vs-port-coquitlam-ca>
 - [Venta en Antofagasta (Chile) vs Portimão (Portugal): Portimão (Portugal) es 2,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-antofagasta-cl-vs-portimao-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-antofagasta-cl-vs-portimao-pt>
@@ -1722,6 +1723,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Quilpué (Chile) por número de habitaciones: de UF 2.454,01 (2 habitaciones) a UF 6.000,00 (4 o más habitaciones) (diciembre de 2026)](precio-por-habitaciones-venta-quilpue-chile.md) — estudio: <https://www.aptologia.com/estudios/precio-por-habitaciones-venta-quilpue-chile>
 - [Venta en Quilpué (Chile) por tamaño: el m² cuesta UF 38,28 en 40 a 69 m² y UF 38,22 en 150 m² o más (diciembre de 2026)](precio-por-tamano-venta-quilpue-chile.md) — estudio: <https://www.aptologia.com/estudios/precio-por-tamano-venta-quilpue-chile>
 - [Venta en Quilpué (Chile) según el número de baños: el m² va de UF 35,86 (1 baño) a UF 45,77 (3 baños o más) (diciembre de 2026)](precio-por-banos-venta-quilpue-chile.md) — estudio: <https://www.aptologia.com/estudios/precio-por-banos-venta-quilpue-chile>
+- [Venta en Quilpué (Chile) vs Rennes (Francia): Rennes (Francia) es 2,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-quilpue-cl-vs-rennes-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-quilpue-cl-vs-rennes-fr>
 - [Venta en Quilpué (Chile) vs Richmond (Canadá): Richmond (Canadá) es 5,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-quilpue-cl-vs-richmond-ca.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-quilpue-cl-vs-richmond-ca>
 - [Venta en Quilpué (Chile) vs Roquetas de Mar (España): Roquetas de Mar (España) es 1,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-quilpue-cl-vs-roquetas-de-mar-es.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-quilpue-cl-vs-roquetas-de-mar-es>
 - [Venta en Quilpué (Chile) vs Saanich (Canadá): Saanich (Canadá) es 6,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-quilpue-cl-vs-saanich-ca.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-quilpue-cl-vs-saanich-ca>
